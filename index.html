@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Image Gallery</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+<h1>My Image Gallery</h1>
+
+<div class="filters">
+
+<button onclick="filterImages('all')">All</button>
+<button onclick="filterImages('nature')">Nature</button>
+<button onclick="filterImages('city')">City</button>
+
+</div>
+
+<div class="gallery">
+
+<img class="nature" src="https://picsum.photos/300/200?1">
+
+<img class="city" src="https://picsum.photos/300/200?2">
+
+<img class="nature" src="https://picsum.photos/300/200?3">
+
+<img class="city" src="https://picsum.photos/300/200?4">
+
+</div>
+
+<div class="lightbox">
+    <span class="close">&times;</span>
+    <img class="lightbox-img">
+    <button id="prev">Previous</button>
+    <button id="next">Next</button>
+</div>
+
+
+<script src="script.js"></script>
+
+</body>
+</html>
